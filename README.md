@@ -10,7 +10,7 @@
   <a href="https://github.com/iwanskyy/Mutsu/issues">Feedback</a>
 </p>
 
-<p align="center"><sub>macOS 15+ &nbsp;·&nbsp; Version 1.0, build 30 &nbsp;·&nbsp; Binary preview</sub></p>
+<p align="center"><sub>macOS 15+ &nbsp;·&nbsp; Version 1.0, build 30 &nbsp;·&nbsp; TestFlight preview</sub></p>
 
 ## Your client work, in context.
 
@@ -37,13 +37,11 @@ Built for independent professionals and small teams who work on a Mac, it brings
 - **Context over data entry.** Connect conversations, contacts, cases and tasks.
 - **Human in control.** The product is designed to prepare actions for review, not send messages without approval.
 
-## Try Mutsu
+## Preview availability
 
-1. Download [Mutsu 1.0 for macOS](https://github.com/iwanskyy/Mutsu/releases/download/v1.0-build30/Mutsu-1.0-build30-mac.zip).
-2. Extract the archive and move `Mutsu.app` to Applications.
-3. Open the application using the normal macOS installation flow.
+The [build 30 archive](https://github.com/iwanskyy/Mutsu/releases/tag/v1.0-build30) is a TestFlight-signed beta artifact, not a Developer ID-notarized standalone installer. For beta installation, use TestFlight with authorized access. An independently signed distribution will require a new build from the full source project.
 
-This is a pre-release binary distribution. The ZIP has been integrity-checked; installation and Apple notarization have not been independently verified. Source code is not included in this repository.
+Source code is not included in this repository.
 
 ## About
 
