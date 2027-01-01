@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iwanskyy/Mutsu/releases/download/v1.0.1-build31-recovery/Mutsu-Recovery-1.0.1-build31-mac-arm64.zip"><strong>Download recovery preview ↓</strong></a>
+  <a href="https://github.com/iwanskyy/Mutsu/releases/download/v1.0.1-build31-recovery/Mutsu-1.0.1-build31-mac-arm64-notarized.zip"><strong>Download notarized preview ↓</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/iwanskyy/Mutsu/releases/tag/v1.0.1-build31-recovery">Release notes</a>
   &nbsp;·&nbsp;
@@ -39,9 +39,9 @@ Built for independent professionals and small teams who work on a Mac, it brings
 
 ## Preview availability
 
-The [build 31 recovery preview](https://github.com/iwanskyy/Mutsu/releases/tag/v1.0.1-build31-recovery) is rebuilt from the recovered build-16 source, with fixes for language, sample data, mailbox state and on-device dictation selection. It uses a separate app identifier so it cannot overwrite the TestFlight workspace. 34 selected tests, Release compilation and isolated local launch passed.
+The [build 31 recovery preview](https://github.com/iwanskyy/Mutsu/releases/tag/v1.0.1-build31-recovery) is rebuilt from the recovered build-16 source, with fixes for language, sample data, mailbox state and on-device dictation selection. It uses a separate app identifier so it cannot overwrite the TestFlight workspace. 34 selected tests, Release compilation and isolated local launch passed on the recovery build. The notarized ZIP was unpacked and passed signature validation, Gatekeeper and macOS pre-distribution checks.
 
-**Developer preview only:** ad-hoc signed, not Developer ID-notarized; macOS may block the downloaded package. Live mail and microphone functionality have not been independently verified. iCloud sync is unavailable in this preview.
+**Signed and notarized by Apple:** includes a stapled notarization ticket. Download, unzip and open the app on Apple Silicon Macs running macOS 15 or newer. Live mail and microphone functionality have not been independently verified. iCloud sync is unavailable in this preview.
 
 Source code is not included in this repository.
 
