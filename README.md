@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iwanskyy/Mutsu/releases/download/v1.0-build30/Mutsu-1.0-build30-mac.zip"><strong>Download for Mac ↓</strong></a>
+  <a href="https://github.com/iwanskyy/Mutsu/releases/download/v1.0.1-build31-recovery/Mutsu-Recovery-1.0.1-build31-mac-arm64.zip"><strong>Download recovery preview ↓</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/iwanskyy/Mutsu/releases/tag/v1.0-build30">Release notes</a>
+  <a href="https://github.com/iwanskyy/Mutsu/releases/tag/v1.0.1-build31-recovery">Release notes</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/iwanskyy/Mutsu/issues">Feedback</a>
 </p>
 
-<p align="center"><sub>macOS 15+ &nbsp;·&nbsp; Version 1.0, build 30 &nbsp;·&nbsp; TestFlight preview</sub></p>
+<p align="center"><sub>Apple Silicon · macOS 15+ &nbsp;·&nbsp; Version 1.0.1, build 31 &nbsp;·&nbsp; Recovery preview</sub></p>
 
 ## Your client work, in context.
 
@@ -39,7 +39,9 @@ Built for independent professionals and small teams who work on a Mac, it brings
 
 ## Preview availability
 
-The [build 30 archive](https://github.com/iwanskyy/Mutsu/releases/tag/v1.0-build30) is a TestFlight-signed beta artifact, not a Developer ID-notarized standalone installer. For beta installation, use TestFlight with authorized access. An independently signed distribution will require a new build from the full source project.
+The [build 31 recovery preview](https://github.com/iwanskyy/Mutsu/releases/tag/v1.0.1-build31-recovery) is rebuilt from the recovered build-16 source, with fixes for language, sample data, mailbox state and on-device dictation selection. It uses a separate app identifier so it cannot overwrite the TestFlight workspace. 34 selected tests, Release compilation and isolated local launch passed.
+
+**Developer preview only:** ad-hoc signed, not Developer ID-notarized; macOS may block the downloaded package. Live mail and microphone functionality have not been independently verified. iCloud sync is unavailable in this preview.
 
 Source code is not included in this repository.
 
